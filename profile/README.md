@@ -35,9 +35,33 @@ Security team auditing Solidity, DAML, and Rust projects. We read your code line
     <th width="140">:briefcase: Provider</th>
   </tr>
     <tr>
+    <td align="center"><strong>31</strong></td>
+    <td>Yield Fields</td>
+    <td>Farming game on Robinhood Chain where players grow crops, earn rewards.</td>
+    <td align="center">private</td>
+    <td>November 2026</td>
+    <td><a href="https://www.shieldify.org/">Shieldify</a></td>
+  </tr>
+    <tr>
+    <td align="center"><strong>30</strong></td>
+    <td>private</td>
+    <td>Soulbound-NFT bank on Robinhood Chain that auctions memberships and pays holders TOKEN and vault rewards.</td>
+    <td align="center">private</td>
+    <td>November 2026</td>
+    <td>private</td>
+  </tr>
+    <tr>
+    <td align="center"><strong>29</strong></td>
+    <td>InflowProtocolX</td>
+    <td>Fee-on-transfer DeFi protocol on PulseChain.</td>
+    <td align="center"><a href="https://github.com/shieldify-security/audits-portfolio/blob/main/reports/InflowProtocolX-Security-Review.pdf">Report PDF</a></td>
+    <td>November 2026</td>
+    <td><a href="https://www.shieldify.org/">Shieldify</a></td>
+  </tr>
+    <tr>
     <td align="center"><strong>28</strong></td>
     <td><a href="https://oxley.fun/">Oxley</a></td>
-    <td>launches tokens through auctions, then opens post-auction trading.</td>
+    <td>Launches tokens through auctions, then opens post-auction trading.</td>
     <td align="center">private</td>
     <td>November 2026</td>
     <td><a href="https://oxley.fun/">Oxley</a></td>
@@ -345,6 +369,34 @@ Security team auditing Solidity, DAML, and Rust projects. We read your code line
       <td><a href="https://code4rena.com"><img src="https://img.shields.io/badge/Code4rena-6a1bf5?style=flat&logoColor=white" alt="Code4rena"></a></td>
       <td>1 M</td>
       <td align="center">#6</td>
+    </tr>
+      <tr>
+      <td><strong>Onlend</strong></td>
+      <td>Perpetuals</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
+    </tr>
+      <tr>
+      <td><strong>Arcadia</strong></td>
+      <td>Perpetuals</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
+    </tr>
+      <tr>
+      <td><strong>Centrifuge</strong></td>
+      <td>Perpetuals</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
+    </tr>
+      <tr>
+      <td><strong>Limit Order</strong></td>
+      <td>Perpetuals</td>
+      <td><a href="https://audit-engine.sherlock.xyz/"><img src="https://img.shields.io/badge/Sherlock-black?style=flat&logoColor=white" alt="Sherlock"></a></td>
+      <td>-</td>
+      <td align="center">-</td>
     </tr>
   </tbody>
 </table>
